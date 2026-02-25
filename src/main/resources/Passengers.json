@@ -1,0 +1,305 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "age": 34,
+    "ticket": {
+      "ticketNumber": "SK1001",
+      "seat": "12A",
+      "classType": "ECONOMY"
+    },
+    "luggage": {
+      "weightKg": 18.5,
+      "bagCount": 1
+    },
+    "specialServices": "NONE"
+  },
+  {
+    "id": 2,
+    "name": "Martin Finch",
+    "age": 67,
+    "ticket": {
+      "ticketNumber": "SK1002",
+      "seat": "14C",
+      "classType": "ECONOMY"
+    },
+    "luggage": {
+      "weightKg": 22.0,
+      "bagCount": 2
+    },
+    "specialServices": "WHEELCHAIR"
+  },
+  {
+    "id": 3,
+    "name": "Sandra Lopez",
+    "age": 29,
+    "ticket": {
+      "ticketNumber": "SK1003",
+      "seat": "7B",
+      "classType": "BUSINESS"
+    },
+    "luggage": {
+      "weightKg": 15.0,
+      "bagCount": 1
+    },
+    "specialServices": "NONE"
+  },
+  {
+    "id": 4,
+    "name": "Kevin Wong",
+    "age": 42,
+    "ticket": {
+      "ticketNumber": "SK1004",
+      "seat": "7C",
+      "classType": "BUSINESS"
+    },
+    "luggage": {
+      "weightKg": 25.0,
+      "bagCount": 2
+    },
+    "specialServices": "NONE"
+  },
+  {
+    "id": 5,
+    "name": "Emily Carter",
+    "age": 2,
+    "ticket": {
+      "ticketNumber": "SK1005",
+      "seat": "20A",
+      "classType": "ECONOMY"
+    },
+    "luggage": {
+      "weightKg": 8.0,
+      "bagCount": 1
+    },
+    "specialServices": "INFANT"
+  },
+  {
+    "id": 6,
+    "name": "Jonathan Reed",
+    "age": 51,
+    "ticket": {
+      "ticketNumber": "SK1006",
+      "seat": "3A",
+      "classType": "BUSINESS"
+    },
+    "luggage": {
+      "weightKg": 12.0,
+      "bagCount": 1
+    },
+    "specialServices": "NONE"
+  },
+  {
+    "id": 7,
+    "name": "Priya Desai",
+    "age": 37,
+    "ticket": {
+      "ticketNumber": "SK1007",
+      "seat": "6D",
+      "classType": "BUSINESS"
+    },
+    "luggage": {
+      "weightKg": 19.0,
+      "bagCount": 2
+    },
+    "specialServices": "NONE"
+  },
+  {
+    "id": 8,
+    "name": "Tom Harris",
+    "age": 58,
+    "ticket": {
+      "ticketNumber": "SK1008",
+      "seat": "15A",
+      "classType": "ECONOMY"
+    },
+    "luggage": {
+      "weightKg": 30.0,
+      "bagCount": 2
+    },
+    "specialServices": "NONE"
+  },
+  {
+    "id": 9,
+    "name": "Lena Schmidt",
+    "age": 46,
+    "ticket": {
+      "ticketNumber": "SK1009",
+      "seat": "9F",
+      "classType": "BUSINESS"
+    },
+    "luggage": {
+      "weightKg": 10.0,
+      "bagCount": 1
+    },
+    "specialServices": "NONE"
+  },
+  {
+    "id": 10,
+    "name": "Oscar Petrov",
+    "age": 31,
+    "ticket": {
+      "ticketNumber": "SK1010",
+      "seat": "11D",
+      "classType": "ECONOMY"
+    },
+    "luggage": {
+      "weightKg": 17.4,
+      "bagCount": 1
+    },
+    "specialServices": "NONE"
+  },
+  {
+    "id": 11,
+    "name": "Hannah Kim",
+    "age": 25,
+    "ticket": {
+      "ticketNumber": "SK1011",
+      "seat": "22F",
+      "classType": "ECONOMY"
+    },
+    "luggage": {
+      "weightKg": 13.0,
+      "bagCount": 1
+    },
+    "specialServices": "NONE"
+  },
+  {
+    "id": 12,
+    "name": "Rafael Torres",
+    "age": 39,
+    "ticket": {
+      "ticketNumber": "SK1012",
+      "seat": "4A",
+      "classType": "BUSINESS"
+    },
+    "luggage": {
+      "weightKg": 21.0,
+      "bagCount": 2
+    },
+    "specialServices": "NONE"
+  },
+  {
+    "id": 13,
+    "name": "Marta Kowalski",
+    "age": 55,
+    "ticket": {
+      "ticketNumber": "SK1013",
+      "seat": "18B",
+      "classType": "ECONOMY"
+    },
+    "luggage": {
+      "weightKg": 16.0,
+      "bagCount": 1
+    },
+    "specialServices": "NONE"
+  },
+  {
+    "id": 14,
+    "name": "George Allen",
+    "age": 72,
+    "ticket": {
+      "ticketNumber": "SK1014",
+      "seat": "16C",
+      "classType": "ECONOMY"
+    },
+    "luggage": {
+      "weightKg": 20.0,
+      "bagCount": 2
+    },
+    "specialServices": "WHEELCHAIR"
+  },
+  {
+    "id": 15,
+    "name": "Ivy Chen",
+    "age": 33,
+    "ticket": {
+      "ticketNumber": "SK1015",
+      "seat": "10A",
+      "classType": "ECONOMY"
+    },
+    "luggage": {
+      "weightKg": 14.0,
+      "bagCount": 1
+    },
+    "specialServices": "NONE"
+  },
+  {
+    "id": 16,
+    "name": "Bruno Silva",
+    "age": 44,
+    "ticket": {
+      "ticketNumber": "SK1016",
+      "seat": "2C",
+      "classType": "BUSINESS"
+    },
+    "luggage": {
+      "weightKg": 26.0,
+      "bagCount": 2
+    },
+    "specialServices": "NONE"
+  },
+  {
+    "id": 17,
+    "name": "Natalie Brooks",
+    "age": 19,
+    "ticket": {
+      "ticketNumber": "SK1017",
+      "seat": "23A",
+      "classType": "ECONOMY"
+    },
+    "luggage": {
+      "weightKg": 9.5,
+      "bagCount": 1
+    },
+    "specialServices": "NONE"
+  },
+  {
+    "id": 18,
+    "name": "Kenji Mori",
+    "age": 61,
+    "ticket": {
+      "ticketNumber": "SK1018",
+      "seat": "5D",
+      "classType": "BUSINESS"
+    },
+    "luggage": {
+      "weightKg": 24.0,
+      "bagCount": 2
+    },
+    "specialServices": "NONE"
+  },
+  {
+    "id": 19,
+    "name": "Ella Foster",
+    "age": 4,
+    "ticket": {
+      "ticketNumber": "SK1019",
+      "seat": "21B",
+      "classType": "ECONOMY"
+    },
+    "luggage": {
+      "weightKg": 7.0,
+      "bagCount": 1
+    },
+    "specialServices": "INFANT"
+  },
+  {
+    "id": 20,
+    "name": "Victor Abraham",
+    "age": 48,
+    "ticket": {
+      "ticketNumber": "SK1020",
+      "seat": "13D",
+      "classType": "ECONOMY"
+    },
+    "luggage": {
+      "weightKg": 23.0,
+      "bagCount": 2
+    },
+    "specialServices": "NONE"
+  }
+]
+
+
+
